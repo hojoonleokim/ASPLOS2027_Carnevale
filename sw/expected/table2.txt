@@ -1,0 +1,11 @@
+GEMM (ms)                      linear M=512  linear M=1024  linear M=2048  linear M=4096  QK^T S=1024  QK^T S=4096  PV S=1024
+ours                                   2.83           5.51           11.0           21.9         1.02         14.5       1.59
+Athanasiou et al.                      13.4           26.6           53.4            105         3.58         54.2       3.89
+Algorithm 1 (Cassiers et al.)          71.2            142            281            563         18.5          300       20.8
+
+Truncation                    2^26 elem. (ms)  Same token
+ours                                     0.71       98.1%
+Brosch et al. + Goubin                   2.66       97.9%
+Brosch et al. + Coron et al.             2.60       97.9%
+Athanasiou et al.                        0.72       90.4%
+

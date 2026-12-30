@@ -1,0 +1,7 @@
+table_row,rtl_top,parameters,count_per_sm,area_um2,power_total_w,power_dynamic_w,power_leakage_w
+LATC,latc_acc64_lane,-,128,885.704417,7.739056e-04,7.738239e-04,8.166739e-08
+LATC,tc_acc32_lane,"- (unmodified lane, subtracted)",-128,296.881207,3.349200e-04,3.348901e-04,2.989141e-08
+CSPRNG Cores + ctrl.,csprng_sm_core,AES_ENGINES=4 FIFO_BLOCKS=32 LATCH_ENTRIES=4 SBOX_IMPL=2,1,709260.315252,7.631951e-02,7.625583e-02,6.368359e-05
+CSPRNG Cores + ctrl.,ctr_drbg_central,SBOX_IMPL=2,1/132,15286.824379,3.709365e-03,3.707865e-03,1.499375e-06
+CSPRNG Cores + ctrl.,csprng_context_ctrl,N_SM=132,1/132,2297.962860,1.641730e-04,1.639651e-04,2.079017e-07
+PINI Cores,pini_exec_subpart,FULL_CONFIG_A=1 OPT_DUAL_RAND_MUL=0,4,173331.169618,5.900762e-02,5.899198e-02,1.563801e-05

@@ -1,0 +1,7 @@
+unit,stages,rtl_top,period_40nm_ns,period_asap7_ns,asap7_vt
+LATC,1,latc_acc64_lane,.893753490,.443383494,RVT
+CSPRNG Core: AES engine,11,csprng_aes128_pipe,1.547282469,.489331915,SLVT
+CSPRNG Core: counter,1,csprng_ctr,.494997996,.291023442,RVT
+CSPRNG Core: per-warp latch,1,csprng_latch_pool,.647691534,.341769870,RVT
+PINI Core: arithmetic lane,4,pini_arith_lane64,1.516202460,.466064520,SLVT
+PINI Core: logic lane,3,pini_logic_lane64,.476280532,.275638722,RVT

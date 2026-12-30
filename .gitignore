@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# logs (scripts/unpack_logs.py)
+/carnevale-logs.tar.xz
+/sw/logs/
+/tvla/jetson/logs/
+/hw/sim/logs/
+/hw/rtl/logs/
+
+# made by scripts/*.py and by the runs
+/fig*.pdf
+/smoke/
+/results/
+/smoke_table2/
+/results_table2/
+/sw/results/
+/new.npz
+/build/
+
+# made by sw/scripts
+/sw/data/
+/sw/models/
+/sw/third_party/
+/sw/prompts/long_en.txt
+/sw/cutlass/build/
+/sw/cutlass/tuned_sw/build/
+/sw/cutlass/variants/
+/sw/cutlass/*.so
+
+# made by hw/rtl
+/hw/rtl/sim/build/

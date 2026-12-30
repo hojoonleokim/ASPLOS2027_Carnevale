@@ -1,0 +1,11 @@
+{
+  "models": {
+    "llama3-8b": {"hf_id": "meta-llama/Meta-Llama-3-8B", "ungated": "NousResearch/Meta-Llama-3-8B"},
+    "qwen3-14b": {"hf_id": "Qwen/Qwen3-14B-Base"}
+  },
+  "seq_lens": [128, 256, 512, 1024, 2048, 4096],
+  "batches": {
+    "sm_90": {"resnet20": [1], "bert-base": [1], "resnet20-train": [128]},
+    "sm_120": {"resnet20": [1, 2, 4, 8, 16, 32, 64, 128, 256], "bert-base": [1, 2, 4, 8, 16, 32, 64], "resnet20-train": [8, 16, 32, 64, 128]}
+  }
+}

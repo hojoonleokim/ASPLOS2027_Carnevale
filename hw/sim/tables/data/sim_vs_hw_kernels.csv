@@ -1,0 +1,377 @@
+group,workload,phase,kernel,grid,block,hw_cycles,sim_cycles
+figure 7,Llama-3-8B_S1024,prefill,embed_stage_a_kernel,3006x1x1,256x1x1,15054.34,14519
+figure 7,Llama-3-8B_S1024,prefill,embed_stage_b_kernel,1536x1x1,256x1x1,10160.3,10629
+figure 7,Llama-3-8B_S1024,prefill,embed_stage_b_kernel,1404x1x1,256x1x1,9479.01,10093
+figure 7,Llama-3-8B_S1024,prefill,embed_lift_kernel,96x1x1,256x1x1,11635.44,10056
+figure 7,Llama-3-8B_S1024,prefill,ts_multi_kernel,24576x1x1,256x1x1,129193.64,131490
+figure 7,Llama-3-8B_S1024,prefill,rope_fused_kernel,16384x1x1,256x1x1,168102.16,166933
+figure 7,Llama-3-8B_S1024,prefill,rope_fused_kernel,4096x1x1,256x1x1,46673.06,45648
+figure 7,Llama-3-8B_S1024,prefill,pb_prep_a_hpc_kernel,16384x1x1,256x1x1,85501.13,87976
+figure 7,Llama-3-8B_S1024,prefill,pb_prep_b_hpc_kernel,8192x1x1,256x1x1,71412.73,65612
+figure 7,Llama-3-8B_S1024,prefill,ts_pub_kernel,131072x1x1,256x1x1,724380.52,768793
+figure 7,Llama-3-8B_S1024,prefill,amax_pairwise_kernel_cf,32768x1x1,256x1x1,4981747.03,4701601
+figure 7,Llama-3-8B_S1024,prefill,softmax_exp_sum_masked_kernel,32768x1x1,256x1x1,1797316.72,1651904
+figure 7,Llama-3-8B_S1024,prefill,recip_np2_kernel,128x1x1,256x1x1,16074.42,15793
+figure 7,Llama-3-8B_S1024,prefill,pb_transpose64_kernel,4x32x16,32x32x1,22428.01,22930
+figure 7,Llama-3-8B_S1024,prefill,pb_prep_a_hpc_kernel,131072x1x1,256x1x1,664275.19,713191
+figure 7,Llama-3-8B_S1024,prefill,pb_prep_b_hpc_pfx_kernel,8192x1x1,128x1x1,34609.21,34451
+figure 7,Llama-3-8B_S1024,prefill,pb_cc_prefix_scan_kernel,4x1x1,256x1x1,9724.82,8775
+figure 7,Llama-3-8B_S1024,prefill,ts_pub_kernel,16384x1x1,256x1x1,82235.88,87806
+figure 7,Llama-3-8B_S1024,prefill,int8limb_decompose_kernel,32768x1x1,256x1x1,93314.6,93191
+figure 7,Llama-3-8B_S1024,prefill,ts_multi_kernel,114688x1x1,256x1x1,574435,606227
+figure 7,Llama-3-8B_S1024,prefill,silu_poly_kernel,57344x1x1,256x1x1,6195650.31,6099843
+figure 7,Llama-3-8B_S1024,prefill,int8limb_decompose_kernel,114688x1x1,256x1x1,305234.25,312402
+figure 7,Llama-3-8B_S1024,prefill,ts_apply_ep_kernel,16384x1x1,256x1x1,115062.24,118556
+figure 7,Llama-3-8B_S1024,prefill,invsqrt_chain_kernel,4x1x1,256x1x1,19272.61,19484
+figure 7,Llama-3-8B_S1024,prefill,beaver_mul_kernel,16384x1x1,256x1x1,120965.27,126014
+figure 7,Llama-3-8B_S1024,prefill,pubmul_div_kernel,16384x1x1,256x1x1,83508.61,90183
+figure 7,Llama-3-8B_S1024,decode,embed_stage_a_kernel,501x1x1,256x1x1,6440.27,6817
+figure 7,Llama-3-8B_S1024,decode,embed_stage_b_kernel,256x1x1,256x1x1,6544.36,6651
+figure 7,Llama-3-8B_S1024,decode,embed_stage_b_kernel,234x1x1,256x1x1,6705.68,6816
+figure 7,Llama-3-8B_S1024,decode,embed_lift_kernel,16x1x1,256x1x1,10627.44,10046
+figure 7,Llama-3-8B_S1024,decode,ts_multi_kernel,24x1x1,256x1x1,7007.27,7298
+figure 7,Llama-3-8B_S1024,decode,rope_fused_kernel,16x1x1,256x1x1,7426.65,7476
+figure 7,Llama-3-8B_S1024,decode,rope_fused_kernel,4x1x1,256x1x1,6758.07,6457
+figure 7,Llama-3-8B_S1024,decode,ts_pub_kernel,128x1x1,256x1x1,5732.2,6033
+figure 7,Llama-3-8B_S1024,decode,amax_pairwise_kernel,32x1x1,256x1x1,81002.36,73868
+figure 7,Llama-3-8B_S1024,decode,softmax_exp_sum_masked_kernel,32x1x1,256x1x1,58976.19,55734
+figure 7,Llama-3-8B_S1024,decode,recip_np2_kernel,1x1x1,256x1x1,12019.97,12104
+figure 7,Llama-3-8B_S1024,decode,softmax_normalize_kernel,32x1x1,256x1x1,8179.09,7995
+figure 7,Llama-3-8B_S1024,decode,ts_pub_kernel,16x1x1,256x1x1,4698.09,4926
+figure 7,Llama-3-8B_S1024,decode,ts_multi_kernel,112x1x1,256x1x1,7366.68,7343
+figure 7,Llama-3-8B_S1024,decode,silu_poly_kernel,56x1x1,256x1x1,28980.58,27319
+figure 7,Llama-3-8B_S1024,decode,int8limb_decompose_kernel,112x1x1,256x1x1,5217.16,4983
+figure 7,Llama-3-8B_S1024,decode,ts_apply_ep_kernel,16x1x1,256x1x1,7037.12,6911
+figure 7,Llama-3-8B_S1024,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,33052.33,33298
+figure 7,Llama-3-8B_S1024,decode,int8limb_decompose_kernel,32x1x1,256x1x1,5122.92,4947
+figure 7,Llama-3-8B_S1024,decode,ts_apply_ep_kernel,501x1x1,256x1x1,7803.85,7913
+figure 7,Llama-3-8B_S1024,decode,argmax_level1_kernel,126x1x1,256x1x1,58931.64,57121
+figure 7,Llama-3-8B_S1024,decode,argmax_level2_kernel,1x1x1,256x1x1,37713.7,40350
+figure 7,Qwen3-14B_S1024,prefill,embed_stage_a_kernel,2968x1x1,256x1x1,14653.49,14468
+figure 7,Qwen3-14B_S1024,prefill,embed_stage_b_kernel,1280x1x1,256x1x1,9646.19,9721
+figure 7,Qwen3-14B_S1024,prefill,embed_stage_b_kernel,815x1x1,256x1x1,7791.15,7321
+figure 7,Qwen3-14B_S1024,prefill,embed_lift_kernel,100x1x1,256x1x1,11828.42,10059
+figure 7,Qwen3-14B_S1024,prefill,invsqrt_chain_kernel,160x1x1,256x1x1,25198.49,24135
+figure 7,Qwen3-14B_S1024,prefill,invsqrt_chain_kernel,32x1x1,256x1x1,19259.8,19299
+figure 7,Qwen3-14B_S1024,prefill,beaver_mul_kernel,4096x1x1,256x1x1,34313.68,35466
+figure 7,Qwen3-14B_S1024,prefill,pubmul_div_kernel,4096x1x1,256x1x1,23084.93,24150
+figure 7,Qwen3-14B_S1024,prefill,ts_apply_ep_kernel,4096x1x1,256x1x1,21568.13,23549
+figure 7,Qwen3-14B_S1024,prefill,rope_fused_kernel,20480x1x1,256x1x1,208012.42,207237
+figure 7,Qwen3-14B_S1024,prefill,rope_fused_kernel,4096x1x1,256x1x1,46662.32,45378
+figure 7,Qwen3-14B_S1024,prefill,pb_prep_a_hpc_kernel,20480x1x1,256x1x1,106495.86,103025
+figure 7,Qwen3-14B_S1024,prefill,pb_prep_b_hpc_kernel,8192x1x1,256x1x1,71323.77,65141
+figure 7,Qwen3-14B_S1024,prefill,ts_pub_kernel,163840x1x1,256x1x1,904179.6,928421
+figure 7,Qwen3-14B_S1024,prefill,amax_pairwise_kernel_cf,40960x1x1,256x1x1,6217295.45,5858342
+figure 7,Qwen3-14B_S1024,prefill,softmax_exp_sum_masked_kernel,40960x1x1,256x1x1,2243325.47,2044040
+figure 7,Qwen3-14B_S1024,prefill,recip_np2_kernel,160x1x1,256x1x1,24469.49,23770
+figure 7,Qwen3-14B_S1024,prefill,pb_transpose64_kernel,4x32x16,32x32x1,22477.92,23421
+figure 7,Qwen3-14B_S1024,prefill,pb_prep_a_hpc_kernel,163840x1x1,256x1x1,830698.36,859032
+figure 7,Qwen3-14B_S1024,prefill,pb_prep_b_hpc_pfx_kernel,8192x1x1,128x1x1,34526.9,33197
+figure 7,Qwen3-14B_S1024,prefill,pb_cc_prefix_scan_kernel,4x1x1,256x1x1,9307.85,8871
+figure 7,Qwen3-14B_S1024,prefill,ts_pub_kernel,20480x1x1,256x1x1,102985.32,104209
+figure 7,Qwen3-14B_S1024,prefill,int8limb_decompose_kernel,40960x1x1,256x1x1,115860.44,115103
+figure 7,Qwen3-14B_S1024,prefill,ts_multi_kernel,139264x1x1,256x1x1,698170.29,748414
+figure 7,Qwen3-14B_S1024,prefill,silu_poly_kernel,69632x1x1,256x1x1,7517609.51,7402363
+figure 7,Qwen3-14B_S1024,prefill,int8limb_decompose_kernel,139264x1x1,256x1x1,370610.5,369869
+figure 7,Qwen3-14B_S1024,prefill,ts_apply_ep_kernel,20480x1x1,256x1x1,143335.05,149018
+figure 7,Qwen3-14B_S1024,prefill,invsqrt_chain_kernel,4x1x1,256x1x1,20317.88,20116
+figure 7,Qwen3-14B_S1024,prefill,beaver_mul_kernel,20480x1x1,256x1x1,149751.87,152629
+figure 7,Qwen3-14B_S1024,prefill,pubmul_div_kernel,20480x1x1,256x1x1,104366.71,107855
+figure 7,Qwen3-14B_S1024,decode,embed_stage_a_kernel,594x1x1,256x1x1,6695.97,6959
+figure 7,Qwen3-14B_S1024,decode,embed_stage_b_kernel,256x1x1,256x1x1,6599.75,6825
+figure 7,Qwen3-14B_S1024,decode,embed_stage_b_kernel,163x1x1,256x1x1,6593.21,6752
+figure 7,Qwen3-14B_S1024,decode,embed_lift_kernel,20x1x1,256x1x1,10952.48,9986
+figure 7,Qwen3-14B_S1024,decode,rmsnorm_nt_kernel,40x1x1,256x1x1,16666.28,16307
+figure 7,Qwen3-14B_S1024,decode,rmsnorm_nt_kernel,8x1x1,256x1x1,14626.56,14295
+figure 7,Qwen3-14B_S1024,decode,ts_apply_ep_kernel,4x1x1,256x1x1,5544.74,5623
+figure 7,Qwen3-14B_S1024,decode,rope_fused_kernel,20x1x1,256x1x1,7305.22,8226
+figure 7,Qwen3-14B_S1024,decode,rope_fused_kernel,4x1x1,256x1x1,6617.09,6424
+figure 7,Qwen3-14B_S1024,decode,ts_pub_kernel,160x1x1,256x1x1,6146.03,6651
+figure 7,Qwen3-14B_S1024,decode,amax_pairwise_kernel,40x1x1,256x1x1,81513.82,73954
+figure 7,Qwen3-14B_S1024,decode,softmax_exp_sum_masked_kernel,40x1x1,256x1x1,59013.94,55972
+figure 7,Qwen3-14B_S1024,decode,recip_np2_kernel,1x1x1,256x1x1,12431.67,12049
+figure 7,Qwen3-14B_S1024,decode,softmax_normalize_kernel,40x1x1,256x1x1,8271.34,8000
+figure 7,Qwen3-14B_S1024,decode,ts_pub_kernel,20x1x1,256x1x1,4803.14,4918
+figure 7,Qwen3-14B_S1024,decode,ts_multi_kernel,136x1x1,256x1x1,7391.59,7676
+figure 7,Qwen3-14B_S1024,decode,silu_poly_kernel,68x1x1,256x1x1,29043.97,27327
+figure 7,Qwen3-14B_S1024,decode,int8limb_decompose_kernel,136x1x1,256x1x1,5393.14,5076
+figure 7,Qwen3-14B_S1024,decode,ts_apply_ep_kernel,20x1x1,256x1x1,7114.08,6903
+figure 7,Qwen3-14B_S1024,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,37390.23,37818
+figure 7,Qwen3-14B_S1024,decode,int8limb_decompose_kernel,40x1x1,256x1x1,5170.47,4945
+figure 7,Qwen3-14B_S1024,decode,ts_apply_ep_kernel,594x1x1,256x1x1,8458.62,8559
+figure 7,Qwen3-14B_S1024,decode,argmax_level1_kernel,149x1x1,256x1x1,69711.88,66444
+figure 7,Qwen3-14B_S1024,decode,argmax_level2_kernel,1x1x1,256x1x1,42640.36,44661
+figure 7,Llama-3-8B_S2048,prefill,embed_stage_a_kernel,128256x1x1,256x1x1,419580.15,435934
+figure 7,Llama-3-8B_S2048,prefill,embed_stage_b_kernel,65536x1x1,256x1x1,221055.335,223654
+figure 7,Llama-3-8B_S2048,prefill,embed_stage_b_kernel,59904x1x1,256x1x1,202720.445,204982
+figure 7,Llama-3-8B_S2048,prefill,embed_lift_kernel,4096x1x1,256x1x1,97703.895,97740
+figure 7,Llama-3-8B_S2048,prefill,int8limb_decompose8_kernel,28672x1x1,256x1x1,563418.38,559103
+figure 7,Llama-3-8B_S2048,prefill,rope_fused_kernel,32768x1x1,256x1x1,347849.195,366745
+figure 7,Llama-3-8B_S2048,prefill,rope_fused_kernel,8192x1x1,256x1x1,91694.84,95436
+figure 7,Llama-3-8B_S2048,prefill,pb_prep_a_hpc_kernel,32768x1x1,256x1x1,165561.38,182014
+figure 7,Llama-3-8B_S2048,prefill,pb_prep_b_hpc_kernel,16384x1x1,256x1x1,116885.765,111037
+figure 7,Llama-3-8B_S2048,prefill,ts_pub_kernel,524288x1x1,256x1x1,3278551.375,3340485
+figure 7,Llama-3-8B_S2048,prefill,recip_np2_kernel,256x1x1,256x1x1,26059.33,25589
+figure 7,Llama-3-8B_S2048,prefill,pb_transpose64_kernel,4x64x16,32x32x1,58980.165,57324
+figure 7,Llama-3-8B_S2048,prefill,pb_prep_a_hpc_kernel,262144x1x1,256x1x1,2656455.285,2622708
+figure 7,Llama-3-8B_S2048,prefill,pb_prep_b_hpc_pfx_kernel,16384x1x1,128x1x1,64178.145,62158
+figure 7,Llama-3-8B_S2048,prefill,pb_cc_prefix_scan_kernel,4x1x1,256x1x1,17948.88,16818
+figure 7,Llama-3-8B_S2048,prefill,ts_pub_kernel,32768x1x1,256x1x1,159391.385,170939
+figure 7,Llama-3-8B_S2048,prefill,int8limb_decompose_perm8_kernel,8192x1x1,256x1x1,165725.66,168308
+figure 7,Llama-3-8B_S2048,prefill,int8limb_decompose8_kernel,8192x1x1,256x1x1,160345.17,164681
+figure 7,Llama-3-8B_S2048,prefill,int8limb_decompose_perm8_kernel,28672x1x1,256x1x1,570440.365,578967
+figure 7,Llama-3-8B_S2048,prefill,invsqrt_chain_kernel,8x1x1,256x1x1,21675.79,20668
+figure 7,Llama-3-8B_S2048,prefill,pini_mul_kernel,32768x1x1,256x1x1,268363.03,252570
+figure 7,Llama-3-8B_S2048,prefill,pubmul_div_kernel,32768x1x1,256x1x1,166922.09,189453
+figure 7,Llama-3-8B_S2048,decode,embed_stage_a_kernel,501x1x1,256x1x1,6760.94,7340
+figure 7,Llama-3-8B_S2048,decode,embed_stage_b_kernel,256x1x1,256x1x1,6672.64,6768
+figure 7,Llama-3-8B_S2048,decode,embed_stage_b_kernel,234x1x1,256x1x1,6878.94,6678
+figure 7,Llama-3-8B_S2048,decode,embed_lift_kernel,16x1x1,256x1x1,10549.86,10731
+figure 7,Llama-3-8B_S2048,decode,rope_fused_kernel,16x1x1,256x1x1,7078.68,7424
+figure 7,Llama-3-8B_S2048,decode,rope_fused_kernel,4x1x1,256x1x1,6625.29,6666
+figure 7,Llama-3-8B_S2048,decode,ts_pub_kernel,256x1x1,256x1x1,6865.82,6681
+figure 7,Llama-3-8B_S2048,decode,amax_pairwise_kernel,32x1x1,256x1x1,75343.065,75685
+figure 7,Llama-3-8B_S2048,decode,softmax_exp_sum_masked_kernel,32x1x1,256x1x1,108490.17,105842
+figure 7,Llama-3-8B_S2048,decode,recip_np2_kernel,1x1x1,256x1x1,13706.955,13278
+figure 7,Llama-3-8B_S2048,decode,softmax_normalize_kernel,32x1x1,256x1x1,10627.44,10767
+figure 7,Llama-3-8B_S2048,decode,ts_pub_kernel,16x1x1,256x1x1,5306.63,5229
+figure 7,Llama-3-8B_S2048,decode,silu_poly_kernel,56x1x1,256x1x1,30118.47,29285
+figure 7,Llama-3-8B_S2048,decode,int8limb_decompose8_kernel,14x1x1,256x1x1,6687.48,6333
+figure 7,Llama-3-8B_S2048,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,40741.98,39346
+figure 7,Llama-3-8B_S2048,decode,int8limb_decompose8_kernel,4x1x1,256x1x1,6558.68,5918
+figure 7,Llama-3-8B_S2048,decode,argmax_level1_kernel,126x1x1,256x1x1,62063.8,59910
+figure 7,Llama-3-8B_S2048,decode,argmax_level2_kernel,1x1x1,256x1x1,40752.23,41434
+figure 7,Llama-3-8B_S4096,prefill,embed_stage_a_kernel,128256x1x1,256x1x1,419575.31,435888
+figure 7,Llama-3-8B_S4096,prefill,embed_stage_b_kernel,65536x1x1,256x1x1,221153.14,222990
+figure 7,Llama-3-8B_S4096,prefill,embed_stage_b_kernel,59904x1x1,256x1x1,202775.175,204148
+figure 7,Llama-3-8B_S4096,prefill,embed_lift_kernel,4096x1x1,256x1x1,97584.7,97826
+figure 7,Llama-3-8B_S4096,prefill,int8limb_decompose8_kernel,57344x1x1,256x1x1,1134347.23,1124122
+figure 7,Llama-3-8B_S4096,prefill,rope_fused_kernel,65536x1x1,256x1x1,689986.155,725702
+figure 7,Llama-3-8B_S4096,prefill,rope_fused_kernel,16384x1x1,256x1x1,177048.25,185407
+figure 7,Llama-3-8B_S4096,prefill,pb_prep_b_hpc_kernel,32768x1x1,256x1x1,226183.955,217814
+figure 7,Llama-3-8B_S4096,prefill,recip_np2_kernel,512x1x1,256x1x1,45807.365,44648
+figure 7,Llama-3-8B_S4096,prefill,pb_transpose64_kernel,4x128x16,32x32x1,111188.955,103467
+figure 7,Llama-3-8B_S4096,prefill,pb_prep_b_hpc_pfx_kernel,32768x1x1,128x1x1,121060.04,118421
+figure 7,Llama-3-8B_S4096,prefill,pb_cc_prefix_scan_kernel,4x1x1,256x1x1,32462.59,28751
+figure 7,Llama-3-8B_S4096,prefill,ts_pub_kernel,65536x1x1,256x1x1,321777.575,323502
+figure 7,Llama-3-8B_S4096,prefill,int8limb_decompose_perm8_kernel,16384x1x1,256x1x1,328905.005,325346
+figure 7,Llama-3-8B_S4096,prefill,int8limb_decompose8_kernel,16384x1x1,256x1x1,322788.44,329609
+figure 7,Llama-3-8B_S4096,prefill,int8limb_decompose_perm8_kernel,57344x1x1,256x1x1,1141996.145,1132896
+figure 7,Llama-3-8B_S4096,prefill,invsqrt_chain_kernel,16x1x1,256x1x1,20126.17,21908
+figure 7,Llama-3-8B_S4096,prefill,pini_mul_kernel,65536x1x1,256x1x1,531559.27,494571
+figure 7,Llama-3-8B_S4096,prefill,pubmul_div_kernel,65536x1x1,256x1x1,330832.3,359982
+figure 7,Llama-3-8B_S4096,decode,embed_stage_a_kernel,501x1x1,256x1x1,6467.45,6609
+figure 7,Llama-3-8B_S4096,decode,embed_stage_b_kernel,256x1x1,256x1x1,6611.85,6617
+figure 7,Llama-3-8B_S4096,decode,embed_stage_b_kernel,234x1x1,256x1x1,6619.11,6695
+figure 7,Llama-3-8B_S4096,decode,embed_lift_kernel,16x1x1,256x1x1,10681.68,10731
+figure 7,Llama-3-8B_S4096,decode,rope_fused_kernel,16x1x1,256x1x1,7064.625,7225
+figure 7,Llama-3-8B_S4096,decode,rope_fused_kernel,4x1x1,256x1x1,6608.885,6539
+figure 7,Llama-3-8B_S4096,decode,ts_pub_kernel,512x1x1,256x1x1,8508.755,8442
+figure 7,Llama-3-8B_S4096,decode,amax_pairwise_kernel,32x1x1,256x1x1,116723.385,117182
+figure 7,Llama-3-8B_S4096,decode,softmax_exp_sum_masked_kernel,32x1x1,256x1x1,207475.2,200188
+figure 7,Llama-3-8B_S4096,decode,recip_np2_kernel,1x1x1,256x1x1,13042.025,13212
+figure 7,Llama-3-8B_S4096,decode,softmax_normalize_kernel,32x1x1,256x1x1,16278.585,16652
+figure 7,Llama-3-8B_S4096,decode,ts_pub_kernel,16x1x1,256x1x1,5312.555,5237
+figure 7,Llama-3-8B_S4096,decode,silu_poly_kernel,56x1x1,256x1x1,30119.975,29282
+figure 7,Llama-3-8B_S4096,decode,int8limb_decompose8_kernel,14x1x1,256x1x1,6545.035,6307
+figure 7,Llama-3-8B_S4096,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,40252.68,39466
+figure 7,Llama-3-8B_S4096,decode,int8limb_decompose8_kernel,4x1x1,256x1x1,6539.02,5897
+figure 7,Llama-3-8B_S4096,decode,argmax_level1_kernel,126x1x1,256x1x1,61915.39,59910
+figure 7,Llama-3-8B_S4096,decode,argmax_level2_kernel,1x1x1,256x1x1,40371.73,41434
+figure 7,Qwen3-14B_S2048,prefill,embed_stage_a_kernel,151936x1x1,256x1x1,496307.32,516149
+figure 7,Qwen3-14B_S2048,prefill,embed_stage_b_kernel,65536x1x1,256x1x1,236175.295,239691
+figure 7,Qwen3-14B_S2048,prefill,embed_stage_b_kernel,41728x1x1,256x1x1,152888.335,154608
+figure 7,Qwen3-14B_S2048,prefill,embed_lift_kernel,5120x1x1,256x1x1,118381.53,119111
+figure 7,Qwen3-14B_S2048,prefill,invsqrt_chain_kernel,320x1x1,256x1x1,36957.03,36786
+figure 7,Qwen3-14B_S2048,prefill,invsqrt_chain_kernel,64x1x1,256x1x1,20207.995,21210
+figure 7,Qwen3-14B_S2048,prefill,pini_mul_kernel,8192x1x1,256x1x1,71928.39,67293
+figure 7,Qwen3-14B_S2048,prefill,pubmul_div_kernel,8192x1x1,256x1x1,46046.115,48112
+figure 7,Qwen3-14B_S2048,prefill,rope_fused_kernel,40960x1x1,256x1x1,432924.32,456013
+figure 7,Qwen3-14B_S2048,prefill,rope_fused_kernel,8192x1x1,256x1x1,91704.985,95399
+figure 7,Qwen3-14B_S2048,prefill,pb_prep_a_hpc_kernel,40960x1x1,256x1x1,201507.325,217271
+figure 7,Qwen3-14B_S2048,prefill,pb_prep_b_hpc_kernel,16384x1x1,256x1x1,116644.805,111956
+figure 7,Qwen3-14B_S2048,prefill,ts_pub_kernel,655360x1x1,256x1x1,4094047.805,4163503
+figure 7,Qwen3-14B_S2048,prefill,recip_np2_kernel,320x1x1,256x1x1,35942.35,35008
+figure 7,Qwen3-14B_S2048,prefill,pb_transpose64_kernel,4x64x16,32x32x1,59501.955,56764
+figure 7,Qwen3-14B_S2048,prefill,pb_prep_a_hpc_kernel,262144x1x1,256x1x1,3312671.045,3173024
+figure 7,Qwen3-14B_S2048,prefill,pb_prep_b_hpc_pfx_kernel,16384x1x1,128x1x1,64150.64,62769
+figure 7,Qwen3-14B_S2048,prefill,pb_cc_prefix_scan_kernel,4x1x1,256x1x1,18065.115,17915
+figure 7,Qwen3-14B_S2048,prefill,ts_pub_kernel,40960x1x1,256x1x1,196381.59,202175
+figure 7,Qwen3-14B_S2048,prefill,int8limb_decompose_perm8_kernel,10240x1x1,256x1x1,204610.82,206708
+figure 7,Qwen3-14B_S2048,prefill,int8limb_decompose8_kernel,10240x1x1,256x1x1,199627.88,212251
+figure 7,Qwen3-14B_S2048,prefill,int8limb_decompose_perm8_kernel,34816x1x1,256x1x1,689982.28,702767
+figure 7,Qwen3-14B_S2048,prefill,int8limb_decompose8_kernel,34816x1x1,256x1x1,682856.045,680023
+figure 7,Qwen3-14B_S2048,prefill,invsqrt_chain_kernel,8x1x1,256x1x1,21941.92,21528
+figure 7,Qwen3-14B_S2048,prefill,pini_mul_kernel,40960x1x1,256x1x1,333628.575,309142
+figure 7,Qwen3-14B_S2048,prefill,pubmul_div_kernel,40960x1x1,256x1x1,205306.5,216059
+figure 7,Qwen3-14B_S2048,decode,embed_stage_a_kernel,594x1x1,256x1x1,7045.2,6926
+figure 7,Qwen3-14B_S2048,decode,embed_stage_b_kernel,256x1x1,256x1x1,6727.225,6677
+figure 7,Qwen3-14B_S2048,decode,embed_stage_b_kernel,163x1x1,256x1x1,6740.91,6447
+figure 7,Qwen3-14B_S2048,decode,embed_lift_kernel,20x1x1,256x1x1,10600.98,10731
+figure 7,Qwen3-14B_S2048,decode,rmsnorm_nt2_kernel,48x1x1,256x1x1,17939.665,17781
+figure 7,Qwen3-14B_S2048,decode,rope_fused_kernel,20x1x1,256x1x1,7053.685,7338
+figure 7,Qwen3-14B_S2048,decode,rope_fused_kernel,4x1x1,256x1x1,6614.15,6280
+figure 7,Qwen3-14B_S2048,decode,ts_pub_kernel,320x1x1,256x1x1,7564.85,7420
+figure 7,Qwen3-14B_S2048,decode,amax_pairwise_kernel,40x1x1,256x1x1,75019.72,75456
+figure 7,Qwen3-14B_S2048,decode,softmax_exp_sum_masked_kernel,40x1x1,256x1x1,108542.525,107231
+figure 7,Qwen3-14B_S2048,decode,recip_np2_kernel,1x1x1,256x1x1,13385.7,13166
+figure 7,Qwen3-14B_S2048,decode,softmax_normalize_kernel,40x1x1,256x1x1,10620.125,10771
+figure 7,Qwen3-14B_S2048,decode,ts_pub_kernel,20x1x1,256x1x1,5265.79,5256
+figure 7,Qwen3-14B_S2048,decode,silu_poly_kernel,68x1x1,256x1x1,30388.825,29292
+figure 7,Qwen3-14B_S2048,decode,int8limb_decompose8_kernel,17x1x1,256x1x1,6648.275,6319
+figure 7,Qwen3-14B_S2048,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,45946.56,44919
+figure 7,Qwen3-14B_S2048,decode,int8limb_decompose8_kernel,5x1x1,256x1x1,6477.06,6289
+figure 7,Qwen3-14B_S2048,decode,argmax_level1_kernel,149x1x1,256x1x1,73558.29,69500
+figure 7,Qwen3-14B_S2048,decode,argmax_level2_kernel,1x1x1,256x1x1,46217.35,46536
+figure 7,Qwen3-14B_S4096,prefill,embed_stage_a_kernel,151936x1x1,256x1x1,496271.235,515999
+figure 7,Qwen3-14B_S4096,prefill,embed_stage_b_kernel,65536x1x1,256x1x1,236176.61,239379
+figure 7,Qwen3-14B_S4096,prefill,embed_stage_b_kernel,41728x1x1,256x1x1,152721.965,154699
+figure 7,Qwen3-14B_S4096,prefill,embed_lift_kernel,5120x1x1,256x1x1,118438.375,119163
+figure 7,Qwen3-14B_S4096,prefill,invsqrt_chain_kernel,640x1x1,256x1x1,57116.41,55155
+figure 7,Qwen3-14B_S4096,prefill,invsqrt_chain_kernel,128x1x1,256x1x1,20617.455,21152
+figure 7,Qwen3-14B_S4096,prefill,pini_mul_kernel,16384x1x1,256x1x1,138229.38,127393
+figure 7,Qwen3-14B_S4096,prefill,pubmul_div_kernel,16384x1x1,256x1x1,86853.615,89974
+figure 7,Qwen3-14B_S4096,prefill,rope_fused_kernel,81920x1x1,256x1x1,860727.525,907095
+figure 7,Qwen3-14B_S4096,prefill,rope_fused_kernel,16384x1x1,256x1x1,177305.235,185404
+figure 7,Qwen3-14B_S4096,prefill,pb_prep_a_hpc_kernel,81920x1x1,256x1x1,408992.835,433960
+figure 7,Qwen3-14B_S4096,prefill,pb_prep_b_hpc_kernel,32768x1x1,256x1x1,226413.285,215672
+figure 7,Qwen3-14B_S4096,prefill,recip_np2_kernel,640x1x1,256x1x1,55710.985,53827
+figure 7,Qwen3-14B_S4096,prefill,pb_transpose64_s_kernel,4x128x2,32x32x1,19885.095,20566
+figure 7,Qwen3-14B_S4096,prefill,pb_prep_a_hpc_s_kernel,262144x1x1,256x1x1,1736792.655,1774215
+figure 7,Qwen3-14B_S4096,prefill,pb_prep_b_hpc_pfx_kernel,4096x1x1,128x1x1,21539.47,19987
+figure 7,Qwen3-14B_S4096,prefill,pb_cc_prefix_scan_kernel,1x1x1,256x1x1,18834.32,17723
+figure 7,Qwen3-14B_S4096,prefill,ts_pub_kernel,81920x1x1,256x1x1,405917.35,414369
+figure 7,Qwen3-14B_S4096,prefill,int8limb_decompose_perm8_kernel,20480x1x1,256x1x1,409396.905,410350
+figure 7,Qwen3-14B_S4096,prefill,int8limb_decompose8_kernel,20480x1x1,256x1x1,403312.89,408422
+figure 7,Qwen3-14B_S4096,prefill,int8limb_decompose_perm8_kernel,69632x1x1,256x1x1,1380617.42,1405429
+figure 7,Qwen3-14B_S4096,prefill,int8limb_decompose8_kernel,69632x1x1,256x1x1,1373303.03,1378702
+figure 7,Qwen3-14B_S4096,prefill,invsqrt_chain_kernel,16x1x1,256x1x1,20036.45,20239
+figure 7,Qwen3-14B_S4096,prefill,pini_mul_kernel,81920x1x1,256x1x1,663885.955,613069
+figure 7,Qwen3-14B_S4096,prefill,pubmul_div_kernel,81920x1x1,256x1x1,411053.85,423869
+figure 7,Qwen3-14B_S4096,decode,embed_stage_a_kernel,594x1x1,256x1x1,7050.42,6916
+figure 7,Qwen3-14B_S4096,decode,embed_stage_b_kernel,256x1x1,256x1x1,6587.615,6588
+figure 7,Qwen3-14B_S4096,decode,embed_stage_b_kernel,163x1x1,256x1x1,6631.02,6549
+figure 7,Qwen3-14B_S4096,decode,embed_lift_kernel,20x1x1,256x1x1,10573.21,10733
+figure 7,Qwen3-14B_S4096,decode,rmsnorm_nt2_kernel,48x1x1,256x1x1,17939.37,17856
+figure 7,Qwen3-14B_S4096,decode,rope_fused_kernel,20x1x1,256x1x1,7061.695,7319
+figure 7,Qwen3-14B_S4096,decode,rope_fused_kernel,4x1x1,256x1x1,6610.64,6285
+figure 7,Qwen3-14B_S4096,decode,ts_pub_kernel,640x1x1,256x1x1,9320.28,9255
+figure 7,Qwen3-14B_S4096,decode,amax_pairwise_kernel,40x1x1,256x1x1,117851.265,118549
+figure 7,Qwen3-14B_S4096,decode,softmax_exp_sum_masked_kernel,40x1x1,256x1x1,207614.27,198832
+figure 7,Qwen3-14B_S4096,decode,recip_np2_kernel,1x1x1,256x1x1,13191.63,13165
+figure 7,Qwen3-14B_S4096,decode,softmax_normalize_kernel,40x1x1,256x1x1,16285.6,16664
+figure 7,Qwen3-14B_S4096,decode,ts_pub_kernel,20x1x1,256x1x1,5349.245,5239
+figure 7,Qwen3-14B_S4096,decode,silu_poly_kernel,68x1x1,256x1x1,30394.015,29539
+figure 7,Qwen3-14B_S4096,decode,int8limb_decompose8_kernel,17x1x1,256x1x1,6700.435,6317
+figure 7,Qwen3-14B_S4096,decode,rmsnorm_nt_kernel,1x1x1,512x1x1,46241.23,44815
+figure 7,Qwen3-14B_S4096,decode,int8limb_decompose8_kernel,5x1x1,256x1x1,6540.44,6290
+figure 7,Qwen3-14B_S4096,decode,argmax_level1_kernel,149x1x1,256x1x1,73512.64,69471
+figure 7,Qwen3-14B_S4096,decode,argmax_level2_kernel,1x1x1,256x1x1,45808.24,46092
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,32x1x1,256x1x1,15487.62,14153
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,16x1x1,256x1x1,14124.8,14088
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,16x1x1,256x1x1,13942.5,13445
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,32x1x1,256x1x1,14374.3,14116
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,8x1x1,256x1x1,13553.94,14102
+figure 7,ResNet-20,inference,relu_ts_kernel_packed_cl,8x1x1,256x1x1,13687.29,13295
+figure 7,ResNet-20,inference,argmax_head_kernel,1x1x1,32x1x1,32752.12,34385
+figure 7,ResNet-20,inference,mask_fill_kernel,2x1x1,256x1x1,7487.5,7068
+figure 7,ResNet-20,inference,ts_apply_ep_kernel,1x1x1,256x1x1,6084.97,6308
+figure 7,ResNet-20,inference,ts_apply_kernel,1x1x1,256x1x1,4808.17,5472
+figure 7,BERT-Base,inference,gelu_ltz_kernel,512x1x1,384x1x1,118521.47,119062
+figure 7,BERT-Base,inference,amax_pairwise_kernel,96x1x1,128x1x1,93107.41,89158
+figure 7,BERT-Base,inference,softmax_exp_sum_masked_kernel,96x1x1,256x1x1,79847.55,99533
+figure 7,BERT-Base,inference,layernorm_nt_kernel,128x1x1,128x1x1,27799.8,32171
+figure 7,BERT-Base,inference,int8limb_decompose_perm8_kernel,96x1x1,256x1x1,7184.21,6484
+figure 7,BERT-Base,inference,recip_np2_kernel,6x1x1,256x1x1,16668.76,17126
+figure 7,BERT-Base,inference,embed_stage_b_kernel,30528x1x1,256x1x1,111970.65,114279
+figure 7,BERT-Base,inference,int8limb_decompose_perm8_kernel,384x1x1,256x1x1,9627.77,10006
+figure 7,BERT-Base,inference,int8limb_decompose8_kernel,384x1x1,256x1x1,9703.88,9660
+figure 7,BERT-Base,inference,pini_mul_kernel,384x1x1,256x1x1,9127.15,7875
+figure 7,BERT-Base,inference,ts_pub_kernel,768x1x1,256x1x1,8515.38,7785
+figure 7,BERT-Base,inference,embed_stage_a_kernel,15264x1x1,256x1x1,55345.05,56480
+figure 7,BERT-Base,inference,int8limb_decompose8_kernel,96x1x1,256x1x1,6977.23,6371
+figure 7,BERT-Base,inference,ts_pub_kernel,384x1x1,256x1x1,6144.02,6437
+figure 7,BERT-Base,inference,ltz_kernel_packed_tree,2x1x1,256x1x1,11925.12,12800
+figure 7,BERT-Base,inference,pini_mul_kernel,3x1x1,256x1x1,5775.5,6343
+figure 7,BERT-Base,inference,recip_np2_kernel,3x1x1,256x1x1,16441.85,17321
+figure 7,BERT-Base,inference,embed_lift_kernel,384x1x1,256x1x1,16149.56,15768
+figure 7,BERT-Base,inference,exp_kernel,3x1x1,256x1x1,14489.82,14707
+figure 7,BERT-Base,inference,argmax_head_kernel,1x1x1,32x1x1,12051.55,11339
+figure 7,BERT-Base,inference,mask_fill_kernel,1x1x1,256x1x1,6634.47,5653
+figure 7,BERT-Base,inference,ts_apply_kernel,3x1x1,256x1x1,5141.15,5386
+figure 7,BERT-Base,inference,ts_apply_ep_kernel,1x1x1,256x1x1,6438.17,6472
+figure 7,BERT-Base,inference,int8limb_decompose8_kernel,1x1x1,256x1x1,5972.38,6421
+figure 7,BERT-Base,inference,ts_apply_kernel,3x1x1,256x1x1,6000.14,5796
+figure 7,BERT-Base,inference,ts_apply_kernel,3x1x1,256x1x1,4852.55,5195
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11702.42,10144
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x56x1,128x1x1,12132.73,9543
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,17323.71,14404
+decode GEMM and attention,Llama-3-8B_S1024,decode,qk_kernel,33x8x1,128x1x1,27457.38,22146
+decode GEMM and attention,Llama-3-8B_S1024,decode,hpc_splitk_init_kernel,8x1x1,256x1x1,5065.47,4864
+decode GEMM and attention,Llama-3-8B_S1024,decode,hpc_splitk_fin_kernel,16x1x1,256x1x1,5046.08,5164
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_direct_lv2_kernel_multi,224x4x1,128x1x1,91026.41,79408
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11376.56,9179
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_direct_lv2_kernel_multi,128x4x1,128x1x1,91369.61,81388
+decode GEMM and attention,Llama-3-8B_S1024,decode,dlin_direct_lv2_kernel_multi,2004x1x1,128x1x1,671127.85,635365
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11864.68,10139
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x56x1,128x1x1,12034.92,9586
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,17205.36,13947
+decode GEMM and attention,Llama-3-8B_S2048,decode,qk_kernel,65x8x1,128x1x1,48476.24,37992
+decode GEMM and attention,Llama-3-8B_S2048,decode,hpc_splitk_init_kernel,8x1x1,256x1x1,5219.05,4864
+decode GEMM and attention,Llama-3-8B_S2048,decode,hpc_splitk_fin_kernel,16x1x1,256x1x1,5048.28,5204
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_direct_lv2_kernel_multi,224x4x1,128x1x1,91887.76,80473
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11460.45,9147
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_direct_lv2_kernel_multi,128x4x1,128x1x1,91295.36,81448
+decode GEMM and attention,Llama-3-8B_S2048,decode,dlin_direct_lv2_kernel_multi,2004x1x1,128x1x1,669591.29,639981
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11903.47,10337
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x56x1,128x1x1,11927.73,9640
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,17438.33,13976
+decode GEMM and attention,Llama-3-8B_S4096,decode,qk_kernel,129x8x1,128x1x1,80689.05,65683
+decode GEMM and attention,Llama-3-8B_S4096,decode,hpc_splitk_init_kernel,8x1x1,256x1x1,5205.55,4864
+decode GEMM and attention,Llama-3-8B_S4096,decode,hpc_splitk_fin_kernel,16x1x1,256x1x1,5041.65,5195
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_direct_lv2_kernel_multi,224x4x1,128x1x1,90883.26,78706
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x16x1,128x1x1,11705.86,9009
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_direct_lv2_kernel_multi,128x4x1,128x1x1,90999.77,80687
+decode GEMM and attention,Llama-3-8B_S4096,decode,dlin_direct_lv2_kernel_multi,2004x1x1,128x1x1,668634.30,637992
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpn_fused_kernel,544x1x1,128x1x1,222538.21,200702
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,12693.15,10334
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpn_fused_kernel,1x46x1,128x1x1,13856.71,11295
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpn_fused_kernel,1x20x1,128x1x1,12343.76,10453
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,13261.24,11148
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,19183.80,16360
+decode GEMM and attention,Qwen3-14B_S1024,decode,qk_kernel,33x8x1,128x1x1,28679.98,22241
+decode GEMM and attention,Qwen3-14B_S1024,decode,hpc_splitk_init_kernel,10x1x1,256x1x1,5192.29,4879
+decode GEMM and attention,Qwen3-14B_S1024,decode,hpc_splitk_fin_kernel,20x1x1,256x1x1,4978.19,5195
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_direct_lv2_kernel_multi,272x2x1,128x1x1,133500.70,118094
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,11285.12,9167
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_direct_lv2_kernel_multi,160x4x1,128x1x1,128723.02,116498
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,14187.69,11463
+decode GEMM and attention,Qwen3-14B_S1024,decode,dlin_direct_lv2_kernel_multi,2374x1x1,128x1x1,955872.97,917997
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpn_fused_kernel,544x1x1,128x1x1,221012.67,203254
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,12985.94,10204
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpn_fused_kernel,1x46x1,128x1x1,13975.77,11499
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpn_fused_kernel,1x20x1,128x1x1,12550.79,10118
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,13293.58,10903
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,19384.88,16329
+decode GEMM and attention,Qwen3-14B_S2048,decode,qk_kernel,65x8x1,128x1x1,49908.06,40543
+decode GEMM and attention,Qwen3-14B_S2048,decode,hpc_splitk_init_kernel,10x1x1,256x1x1,5188.65,4879
+decode GEMM and attention,Qwen3-14B_S2048,decode,hpc_splitk_fin_kernel,20x1x1,256x1x1,5022.36,5143
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_direct_lv2_kernel_multi,272x2x1,128x1x1,133376.58,118089
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,11365.79,9286
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_direct_lv2_kernel_multi,160x4x1,128x1x1,128205.05,116812
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,14295.41,11967
+decode GEMM and attention,Qwen3-14B_S2048,decode,dlin_direct_lv2_kernel_multi,2374x1x1,128x1x1,953536.36,919059
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpn_fused_kernel,544x1x1,128x1x1,223092.18,201385
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,12675.94,10376
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpn_fused_kernel,1x46x1,128x1x1,13896.59,11468
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpn_fused_kernel,1x20x1,128x1x1,12492.95,10143
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,13174.38,10981
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_direct_lv2_kernel_multi,32x8x1,128x1x1,19161.58,15871
+decode GEMM and attention,Qwen3-14B_S4096,decode,qk_kernel,129x8x1,128x1x1,82552.91,73067
+decode GEMM and attention,Qwen3-14B_S4096,decode,hpc_splitk_init_kernel,10x1x1,256x1x1,5172.25,4879
+decode GEMM and attention,Qwen3-14B_S4096,decode,hpc_splitk_fin_kernel,20x1x1,256x1x1,5017.14,5205
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_direct_lv2_kernel_multi,272x2x1,128x1x1,133329.79,116472
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x20x1,128x1x1,11626.48,9365
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_direct_lv2_kernel_multi,160x4x1,128x1x1,128524.03,116507
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_tc_lv3_warpk_fused_kernel,1x46x1,128x1x1,14175.85,11744
+decode GEMM and attention,Qwen3-14B_S4096,decode,dlin_direct_lv2_kernel_multi,2374x1x1,128x1x1,951327.30,925943
